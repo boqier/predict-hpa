@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- gpa_v1_predicthpa.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

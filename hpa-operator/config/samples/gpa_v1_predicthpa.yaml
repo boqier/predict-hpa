@@ -1,0 +1,11 @@
+apiVersion: gpa.aiops.com/v1
+kind: PredictHPA
+metadata:
+  labels:
+    app.kubernetes.io/name: hpa-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: predicthpa-sample
+spec:
+  deploymentName: "nginx-qps-deployment"
+  predictHost: "machine-learning-python:8080"
+#  predictHost: "127.0.0.1:8080" 本地使用port-foward转发后访问

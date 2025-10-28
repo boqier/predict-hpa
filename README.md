@@ -1,2 +1,6 @@
 # predict-hpa
 测试使用模型来预测pod的副本数量，在利用operator来实现自动扩缩容
+配置servicemorning 时设置错 nginx-ingress的标签，导致无法监控到指标
+在py访问Prometheus暴露的服务时，写错url导致dns解析出问题无法访问。刚开时重新构建镜像发现又出错了，然后为pod添加环境变量解决。
+在将operator安装到集群之前，访问集群内服务时，以及使用kubectl port-forward将端口转发到本地，然后进行访问。
+
